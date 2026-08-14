@@ -1,0 +1,26 @@
+dbt_snowflake_project:
+  outputs:
+    dev:
+      account: EPPTTBU-ZQ09250
+      database: AIRBNB
+      password: 3wDueP4wZxMfWTU  
+      role: ACCOUNTADMIN
+      schema: dbt_schema
+      threads: 1
+      type: snowflake
+      user: AMRITKAUR7
+      warehouse: COMPUTE_WH
+  target: dev
+dbt_snowflake_project:
+  outputs:
+    dev:
+      account: EPPTTBU-ZQ09250
+      database: AIRBNB
+      password: 3wDueP4wZxMfWTU
+      role: ACCOUNTADMIN
+      schema: dbt_schema
+      threads: 1
+      type: snowflake
+      user: AMRITKAUR7
+      warehouse: COMPUTE_WH
+  target: dev
