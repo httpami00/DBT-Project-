@@ -54,12 +54,14 @@ source = { virtual = "." }
 dependencies = [
     { name = "dbt-core" },
     { name = "dbt-snowflake" },
+    { name = "sql" },
 ]
 
 [package.metadata]
 requires-dist = [
     { name = "dbt-core", specifier = ">=1.12.0" },
     { name = "dbt-snowflake", specifier = ">=1.12.0" },
+    { name = "sql", specifier = ">=2022.4.0" },
 ]
 
 [[package]]
@@ -1386,6 +1388,12 @@ sdist = { url = "https://files.pythonhosted.org/packages/e8/c4/ba2f8066cceb6f233
 wheels = [
     { url = "https://files.pythonhosted.org/packages/32/46/9cb0e58b2deb7f82b84065f37f3bffeb12413f947f9388e4cac22c4621ce/sortedcontainers-2.4.0-py2.py3-none-any.whl", hash = "sha256:a163dcaede0f1c021485e957a39245190e74249897e2ae4b2aa38595db237ee0", size = 29575, upload-time = "2021-05-16T22:03:41.177Z" },
 ]
+
+[[package]]
+name = "sql"
+version = "2022.4.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/55/c3/5698668c0d767bbca80d19b8c49c937e2ffc087e5a82c954c463400c4fd3/sql-2022.4.0.tar.gz", hash = "sha256:f8cae71ac27e8bf763c4313497ba68f7e6ec577a1eb997738aaad3b3d5f7a600", size = 4176, upload-time = "2022-03-06T06:08:16.314Z" }
 
 [[package]]
 name = "sqlglot"

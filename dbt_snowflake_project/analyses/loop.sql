@@ -2,7 +2,7 @@
 
 SELECT
 {%for col in cols%}
-{{col}},
+{{col}}
 {%if not loop.last%},{% endif%}
 {%endfor%}
 FROM {{ref('bronze_bookings')}}
